@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <!-- DISPLAY -->
+        <LinearLayout
+            android:id="@+id/cardDisplay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:layout_marginBottom="10dp">
+
+            <TextView
+                android:id="@+id/txtDisplay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="40sp"
+                android:gravity="end"
+                android:maxLines="2"
+                android:scrollHorizontally="true" />
+        </LinearLayout>
+
+        <!-- ACTION ROW -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="10dp">
+
+            <Button android:id="@+id/btnDeg" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="2dp" android:text="DEG" />
+            <Button android:id="@+id/btnStat" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="2dp" android:text="STAT" />
+            <Button android:id="@+id/btnMatrix" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="2dp" android:text="MATRIX" />
+            <Button android:id="@+id/btnDel" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="2dp" android:text="DEL" />
+            <Button android:id="@+id/btnAc" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:layout_margin="2dp" android:text="AC" />
+        </LinearLayout>
+
+        <!-- SCIENTIFIC GRID -->
+        <LinearLayout
+            android:id="@+id/cardScientific"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp"
+            android:layout_marginBottom="10dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnSin" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="SIN" />
+                <Button android:id="@+id/btnCos" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="COS" />
+                <Button android:id="@+id/btnTan" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="TAN" />
+                <Button android:id="@+id/btnAsin" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="SIN-1" />
+                <Button android:id="@+id/btnAcos" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="COS-1" />
+                <Button android:id="@+id/btnAtan" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="TAN-1" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnSinh" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="SINH" />
+                <Button android:id="@+id/btnCosh" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="COSH" />
+                <Button android:id="@+id/btnTanh" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="TANH" />
+                <Button android:id="@+id/btnLog" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="LOG" />
+                <Button android:id="@+id/btnLn" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="LN" />
+                <Button android:id="@+id/btnExp" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="EXP" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnSqrt" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="SQRT" />
+                <Button android:id="@+id/btnSquare" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="X^2" />
+                <Button android:id="@+id/btnCube" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="X^3" />
+                <Button android:id="@+id/btnPowerXY" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="X^Y" />
+                <Button android:id="@+id/btnFactorial" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="N!" />
+                <Button android:id="@+id/btnAbs" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="|X|" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnNpr" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="NPR" />
+                <Button android:id="@+id/btnNcr" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="NCR" />
+                <Button android:id="@+id/btnReciprocal" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="1/X" />
+                <Button android:id="@+id/btnPi" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="PI" />
+                <Button android:id="@+id/btnE" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="E" />
+                <Button android:id="@+id/btnMod" android:layout_width="0dp" android:layout_height="42dp" android:layout_weight="1" android:layout_margin="2dp" android:text="MOD" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- MAIN KEYPAD -->
+        <LinearLayout
+            android:id="@+id/cardKeypad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="8dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btnParen" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="( )" />
+                <Button android:id="@+id/btnPercent" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="%" />
+                <Button android:id="@+id/btnSign" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="+/-" />
+                <Button android:id="@+id/btnDivide" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="/" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn7" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="7" />
+                <Button android:id="@+id/btn8" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="8" />
+                <Button android:id="@+id/btn9" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="9" />
+                <Button android:id="@+id/btnMultiply" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="X" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn4" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="4" />
+                <Button android:id="@+id/btn5" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="5" />
+                <Button android:id="@+id/btn6" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="6" />
+                <Button android:id="@+id/btnSubtract" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="-" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn1" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="1" />
+                <Button android:id="@+id/btn2" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="2" />
+                <Button android:id="@+id/btn3" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="3" />
+                <Button android:id="@+id/btnAdd" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="+" />
+            </LinearLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+                <Button android:id="@+id/btn0" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="2" android:layout_margin="3dp" android:text="0" />
+                <Button android:id="@+id/btnDot" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="." />
+                <Button android:id="@+id/btnEquals" android:layout_width="0dp" android:layout_height="60dp" android:layout_weight="1" android:layout_margin="3dp" android:text="=" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
